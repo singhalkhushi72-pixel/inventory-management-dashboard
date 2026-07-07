@@ -1,0 +1,26 @@
+Item ID,Item Name,Category,Supplier,Quantity,Reorder Level,Unit Price,Last Restocked
+INV001,Wireless Mouse,Electronics,TechSource Ltd,120,30,499,2026-06-01
+INV002,Mechanical Keyboard,Electronics,TechSource Ltd,15,20,2499,2026-05-20
+INV003,USB-C Cable,Electronics,CircuitWorks,300,50,199,2026-06-10
+INV004,27-inch Monitor,Electronics,DisplayTech,8,10,12999,2026-05-15
+INV005,Laptop Stand,Office Supplies,ErgoDesk Co,60,15,899,2026-06-05
+INV006,Office Chair,Furniture,ComfortSeating,5,5,7499,2026-04-28
+INV007,Standing Desk,Furniture,ComfortSeating,3,4,15999,2026-04-30
+INV008,Notebook (Pack of 5),Office Supplies,PaperPlus,200,40,149,2026-06-12
+INV009,Ballpoint Pens (Box),Office Supplies,PaperPlus,500,100,99,2026-06-15
+INV010,External Hard Drive 1TB,Electronics,CircuitWorks,25,10,3499,2026-05-25
+INV011,Webcam HD,Electronics,TechSource Ltd,0,10,1799,2026-04-10
+INV012,Desk Lamp,Furniture,ErgoDesk Co,45,10,699,2026-06-08
+INV013,Whiteboard Markers (Set),Office Supplies,PaperPlus,18,20,249,2026-06-01
+INV014,Bluetooth Speaker,Electronics,SoundWave Inc,32,15,1999,2026-05-30
+INV015,Ergonomic Mouse Pad,Office Supplies,ErgoDesk Co,90,20,299,2026-06-11
+INV016,Printer - LaserJet,Electronics,DisplayTech,4,5,10999,2026-04-18
+INV017,Printer Ink Cartridge,Office Supplies,DisplayTech,10,25,899,2026-05-22
+INV018,Filing Cabinet,Furniture,ComfortSeating,7,5,5499,2026-05-01
+INV019,Conference Speakerphone,Electronics,SoundWave Inc,2,5,6999,2026-04-05
+INV020,Sticky Notes (Pack),Office Supplies,PaperPlus,150,50,79,2026-06-14
+INV021,HDMI Cable,Electronics,CircuitWorks,60,20,349,2026-06-09
+INV022,Office Desk,Furniture,ComfortSeating,6,5,9999,2026-05-05
+INV023,Noise Cancelling Headphones,Electronics,SoundWave Inc,20,10,4999,2026-06-02
+INV024,Paper Shredder,Office Supplies,PaperPlus,9,10,3299,2026-05-18
+INV025,Webcam Ring Light,Electronics,TechSource Ltd,0,8,1299,2026-03-30
